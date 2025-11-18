@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TokoKeren Akun & Jasa Online</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0d1117;
+      color: #e4e6eb;
+      line-height: 1.6;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #161b22;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 1.5rem;
+    }
+    header nav {
+      display: flex;
+      gap: 1rem;
+    }
+    header nav a {
+      color: #58a6ff;
+      text-decoration: none;
+      padding: 0.5rem;
+    }
+    header nav a:hover {
+      background-color: #21262d;
+      border-radius: 5px;
+    }
+    #cart-icon {
+      cursor: pointer;
+    }
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+    }
+    .slide {
+      flex: 0 0 100%;
+      scroll-snap-align: center;
+      background: #0d1117;
+      padding: 3rem 1rem;
+    }
+    .hero {
+      background: url('images/bg-hero.jpg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      color: #fff;
+      width: 100%;
+    }
+    section {
+      padding: 2rem;
+    }
+    .produk-row, .jasa-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .produk-card {
+      background-color: #161b22;
+      padding: 1rem;
+      border-radius: 10px;
+      width: 220px;
+      text-align: center;
+      font-style: italic;
+    }
+    .produk-card img {
+      width: 100%;
+      border-radius: 6px;
+    }
+    button {
+      background: #238636;
+      color: #fff;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #161b22;
+      padding: 1rem;
+      color: #8b949e;
+    }
+    footer a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+    .artikel {
+      background-color: #1a1f2b;
+      padding: 2rem;
+      margin: 2rem 0;
+      text-align: left;
+    }
+    .artikel h3 {
+      color: #58a6ff;
+    }
+    .artikel p {
+      color: #c9d1d9;
+    }
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      header nav {
+        flex-direction: column;
+        width: 100%;
+      }
+      header nav a {
+        width: 100%;
+        text-align: left;
+        padding: 0.5rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TokoKeren</h1>
+    <nav>
+      <a href="#produk">Produk</a>
+      <a href="#jasa">Jasa</a>
+      <a href="#artikel">Artikel</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div id="cart-icon">🛒 <span id="cart-count">0</span></div>
+  </header>
+
+  <div class="slider">
+    <div class="slide">
+      <section class="hero">
+        <div class="hero-overlay">
+          <h2>Jual Beli Akun & Jasa</h2>
+          <p>Tempat Terbaik Untuk Jual-Beli Akun Game, Sosmed, Dan Jasa Digital Lainnya!</p>
+        </div>
+      </section>
+    </div>
+    <div class="slide">
+      <section id="produk">
+        <h3>Produk Akun Game & Sosmed</h3>
+        <div class="produk-row">
+          <div class="produk-card">
+            <img src="Ngep Ngep.jpg" alt="Free Fire">
+            <h4>FF Sultan</h4>
+            <p>Rp 80.000 - 1.500.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="Mobile Legends.jpg" alt="Mobile Legends">
+            <h4>ML Bintang</h4>
+            <p>Rp 90.000 - 2.000.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="pubg.jpg" alt="PUBG">
+            <h4>PUBG UC Ready</h4>
+            <p>Rp 100.000 - 2.500.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="codm.jpg" alt="CODM">
+            <h4>COD Mobile Elite</h4>
+            <p>Rp 95.000 - 1.800.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="coc.jpg" alt="COC">
+            <h4>COC Max Base</h4>
+            <p>Rp 75.000 - 1.300.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="Genshin Impact Logo.jpg" alt="Genshin">
+            <h4>Genshin Impact</h4>
+            <p>Rp 110.000 - 3.000.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="roblox.jpg" alt="Roblox">
+            <h4>Akun Roblox </h4>
+            <p>Rp 50.000 - 900.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="TikTok.jpg"TikTok">
+            <h4>Akun TikTok </h4>
+            <p>Rp 30.000 - 1.200.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="Ig aj.jpg" alt="Instagram">
+            <h4>Akun Instagram Aktif</h4>
+            <p>Rp 40.000 - 1.500.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="All media.jpg" alt="Uncek">
+            <h4>Jasa Uncek Sosmed</h4>
+            <p>Rp 15.000 - 300.000</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="slide">
+      <section id="jasa">
+        <h3>Jasa Tambahan</h3>
+        <div class="jasa-row">
+          <div class="produk-card">
+            <img src="Desain logo.jpg" alt="Desain Logo">
+            <h4>Jasa Desain Logo</h4>
+            <p>Rp 35.000 - 200.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="BMRI.jpg" alt="Edit Video">
+            <h4>Jasa Edit Video</h4>
+            <p>Rp 50.000 - 400.000</p>
+          </div>
+          <div class="produk-card">
+            <img src="All media.jpg" alt="Boost Sosmed">
+            <h4>Boost Sosmed</h4>
+            <p>Rp 20.000 - 150.000</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="slide">
+      <section id="artikel" class="artikel">
+        <h3>Artikel & Info Menarik</h3>
+        <p>Kami menyediakan berbagai informasi seputar jual beli akun, keamanan transaksi digital, dan tips sukses berjualan online. Kunjungi halaman ini secara berkala untuk update terbaru. Jual beli akun game atau media sosial secara daring (online) adalah transaksi yang melibatkan perpindahan kepemilikan akun melalui internet, yang melibatkan penjual dan pembeli yang sepakat. Hukumnya bisa sah jika memenuhi syarat-syarat sahnya perjanjian, seperti adanya kerelaan, objek yang jelas, dan tidak melanggar hukum positif maupun prinsip-prinsip hukum Islam, meskipun aspek legalitas dan etika menjadi diskusi yang kompleks. Transaksi ini berpotensi memiliki risiko seperti penipuan, pelanggaran hak cipta, dan masalah legalitas, sehingga penting untuk selalu waspada dan memahami risikonya sebelum bertransaksi. 
+Definisi dan Dasar Hukum
+Definisi: Jual beli online adalah transaksi jual beli barang dan jasa yang dilakukan melalui media elektronik, terutama internet. Dalam kasus akun game atau media sosial, objeknya adalah aset digital yang berupa akun beserta isinya.
+Dasar Hukum Positif: Jual beli akun dapat dianggap sah menurut hukum positif Indonesia jika semua syarat sah perjanjian dalam Kitab Undang-Undang Hukum Perdata terpenuhi, seperti adanya kesepakatan (kerelaan) dan objek yang jelas.
+Dasar Hukum Islam: Secara prinsip, jual beli online diperbolehkan dalam hukum Islam asalkan memenuhi syarat-syarat tertentu, yaitu adanya kerelaan dari kedua belah pihak, barang yang diperjualbelikan halal dan jelas spesifikasinya, serta dilakukan atas dasar suka sama suka. 
+Potensi Masalah dan Risiko
+Perlindungan Konsumen: Konsumen mungkin tidak memiliki perlindungan yang memadai karena akun game atau media sosial seringkali dianggap sebagai "aset tidak berwujud" dan ada kemungkinan besar pelanggaran terhadap Syarat dan Ketentuan Layanan (ToS) dari platform aslinya.
+Pelanggaran Hak Cipta dan ToS: Secara teknis, penjualan akun sering kali melanggar Syarat dan Ketentuan Layanan yang telah disepakati saat pendaftaran, yang mungkin dapat menyebabkan akun tersebut dinonaktifkan oleh penyedia layanan.
+Risiko Penipuan: Ada risiko penipuan yang tinggi, seperti penjual yang tidak menyerahkan akun setelah menerima pembayaran, atau akun yang dijual ternyata mengandung malware atau telah diretas.
+Potensi Unsur Judi: Ada kemungkinan transaksi akun game mengandung unsur judi, terutama jika ada mekanisme atau imbalan yang tidak jelas, yang dilarang oleh hukum Islam. 
+Etika dan Rekomendasi
+Pentingnya Kehati-hatian: Disarankan untuk selalu berhati-hati dan melakukan riset sebelum bertransaksi.
+Prioritaskan Akun yang Sah dan Terpercaya: Disarankan untuk menghindari transaksi akun yang melanggar Syarat dan Ketentuan Layanan dari platform aslinya, atau akun yang memiliki potensi masalah.
+Gunakan Platform yang Aman dan Terpercaya: Jika memungkinkan, gunakan platform perantara yang terpercaya untuk meminimalkan risiko penipuan dan melindungi diri dari kerugian. </p>
+      </section>
+    </div>
+    <div class="slide">
+      <section id="kontak">
+        <h3>Hubungi Kami</h3>
+        <p>Email: adminardi@tokokeren.com</p>
+        <p>WhatsApp: <a href="https://wa.me/6282135482174" target="_blank">0821-3548-2174</a></p>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 TokoKeren. All rights reserved.</p>
+    <p>Powered by <strong>TokoKeren Team</strong></p>
+  </footer>
+</body>
+</html>
